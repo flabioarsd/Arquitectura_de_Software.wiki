@@ -1,5 +1,5 @@
 # 001 - Uso de 
-**Estado**: 
+### **Estado**: Aceptado
 
 **Contexto**:
 
